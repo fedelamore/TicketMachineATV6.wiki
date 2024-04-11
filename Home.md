@@ -2,8 +2,12 @@
 
 ## Documentação original
 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+# 1
+
+	Engenharia de Requisitos
+As estações de trem frequentemente fornecem máquinas de vender bilhetes que imprimem um  bilhete  quando  um  cliente  insere  a  quantia  correta  para  pagar  a  passagem.  As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -15,16 +19,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
 href="file:///C:/Users/UNIFLT~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<link rel=Edit-Time-Data
-href="file:///C:/Users/UNIFLT~1/AppData/Local/Temp/msohtmlclip1/01/clip_editdata.mso">
-<!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-w\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]-->
 <link rel=themeData
 href="file:///C:/Users/UNIFLT~1/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
 <link rel=colorSchemeMapping
@@ -33,7 +27,7 @@ href="file:///C:/Users/UNIFLT~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
-  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackMoves/>
   <w:TrackFormatting/>
   <w:HyphenationZone>21</w:HyphenationZone>
   <w:PunctuationKerning/>
@@ -661,13 +655,6 @@ href="file:///C:/Users/UNIFLT~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 	mso-font-pitch:variable;
 	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
 @font-face
-	{font-family:"Arial MT";
-	mso-font-alt:Arial;
-	mso-font-charset:1;
-	mso-generic-font-family:swiss;
-	mso-font-pitch:variable;
-	mso-font-signature:0 0 0 0 0 0;}
-@font-face
 	{font-family:Tahoma;
 	panose-1:2 11 6 4 3 5 4 4 2 4;
 	mso-font-alt:Tahoma;
@@ -675,14 +662,6 @@ href="file:///C:/Users/UNIFLT~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
 	mso-font-signature:-520081665 -1073717157 41 0 66047 0;}
-@font-face
-	{font-family:"Trebuchet MS";
-	panose-1:2 11 6 3 2 2 2 2 2 4;
-	mso-font-alt:"Trebuchet MS";
-	mso-font-charset:0;
-	mso-generic-font-family:swiss;
-	mso-font-pitch:variable;
-	mso-font-signature:1671 0 0 0 159 0;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{mso-style-unhide:no;
@@ -694,25 +673,6 @@ href="file:///C:/Users/UNIFLT~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 	font-size:11.0pt;
 	font-family:"Times New Roman",serif;
 	mso-fareast-font-family:"Times New Roman";
-	mso-ansi-language:PT;
-	mso-fareast-language:EN-US;}
-h1
-	{mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-link:"Título 1 Char";
-	margin-top:.05pt;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:108.5pt;
-	text-indent:-35.4pt;
-	mso-pagination:none;
-	mso-outline-level:1;
-	text-autospace:none;
-	font-size:16.0pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;
-	mso-font-kerning:0pt;
 	mso-ansi-language:PT;
 	mso-fareast-language:EN-US;}
 h2
@@ -746,37 +706,6 @@ p.MsoBodyText, li.MsoBodyText, div.MsoBodyText
 	mso-fareast-font-family:Tahoma;
 	mso-ansi-language:PT;
 	mso-fareast-language:EN-US;}
-p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
-	{mso-style-priority:1;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	margin-top:0cm;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:108.5pt;
-	text-indent:-35.4pt;
-	mso-pagination:none;
-	text-autospace:none;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;
-	mso-fareast-font-family:Arial;
-	mso-ansi-language:PT;
-	mso-fareast-language:EN-US;}
-span.Ttulo1Char
-	{mso-style-name:"Título 1 Char";
-	mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:"Título 1";
-	mso-ansi-font-size:16.0pt;
-	mso-bidi-font-size:16.0pt;
-	font-family:"Arial",sans-serif;
-	mso-ascii-font-family:Arial;
-	mso-fareast-font-family:Arial;
-	mso-hansi-font-family:Arial;
-	mso-bidi-font-family:Arial;
-	mso-ansi-language:PT;
-	font-weight:bold;}
 span.Ttulo2Char
 	{mso-style-name:"Título 2 Char";
 	mso-style-priority:9;
@@ -844,45 +773,13 @@ p.TableParagraph, li.TableParagraph, div.TableParagraph
 	mso-pagination:none;
 	text-autospace:none;}
 @page WordSection1
-	{size:595.5pt 842.5pt;
-	margin:73.0pt 11.0pt 14.0pt 12.0pt;
+	{size:612.0pt 792.0pt;
+	margin:70.85pt 3.0cm 70.85pt 3.0cm;
 	mso-header-margin:36.0pt;
 	mso-footer-margin:36.0pt;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
-@page WordSection2
-	{size:595.5pt 842.5pt;
-	margin:71.0pt 11.0pt 14.0pt 12.0pt;
-	mso-header-margin:36.0pt;
-	mso-footer-margin:36.0pt;
-	mso-paper-source:0;}
-div.WordSection2
-	{page:WordSection2;}
-@page WordSection3
-	{size:595.5pt 842.5pt;
-	margin:71.0pt 11.0pt 14.0pt 12.0pt;
-	mso-header-margin:36.0pt;
-	mso-footer-margin:36.0pt;
-	mso-paper-source:0;}
-div.WordSection3
-	{page:WordSection3;}
-@page WordSection4
-	{size:595.5pt 842.5pt;
-	margin:67.0pt 11.0pt 14.0pt 12.0pt;
-	mso-header-margin:36.0pt;
-	mso-footer-margin:36.0pt;
-	mso-paper-source:0;}
-div.WordSection4
-	{page:WordSection4;}
-@page WordSection5
-	{size:595.5pt 842.5pt;
-	margin:67.0pt 11.0pt 14.0pt 12.0pt;
-	mso-header-margin:36.0pt;
-	mso-footer-margin:36.0pt;
-	mso-paper-source:0;}
-div.WordSection5
-	{page:WordSection5;}
  /* List Definitions */
  @list l0
 	{mso-list-id:1544948741;
@@ -1058,128 +955,11 @@ table.TableNormal
 	mso-ansi-language:EN-US;
 	mso-fareast-language:EN-US;}
 </style>
-<![endif]--><!--[if gte mso 9]><xml>
- <o:shapedefaults v:ext="edit" spidmax="1053"/>
-</xml><![endif]--><!--[if gte mso 9]><xml>
- <o:shapelayout v:ext="edit">
-  <o:idmap v:ext="edit" data="1"/>
- </o:shapelayout></xml><![endif]-->
+<![endif]-->
 </head>
 
 <body lang=PT-BR style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
-
-<div class=WordSection1>
-
-<p class=MsoNormal style='margin-top:3.7pt;margin-right:167.95pt;margin-bottom:
-0cm;margin-left:183.15pt;margin-bottom:.0001pt;text-indent:19.65pt;line-height:
-136%'><span lang=PT style='font-size:14.0pt;mso-bidi-font-size:11.0pt;
-line-height:136%;font-family:"Arial MT",sans-serif'>T</span><span lang=PT
-style='font-family:"Arial MT",sans-serif'>ICKET </span><span lang=PT
-style='font-size:14.0pt;mso-bidi-font-size:11.0pt;line-height:136%;font-family:
-"Arial MT",sans-serif'>M</span><span lang=PT style='font-family:"Arial MT",sans-serif'>ACHINE
-</span><span lang=PT style='font-size:14.0pt;mso-bidi-font-size:11.0pt;
-line-height:136%;font-family:"Arial MT",sans-serif'>- I</span><span lang=PT
-style='font-family:"Arial MT",sans-serif'>NSPEÇÃO<span style='letter-spacing:
-.05pt'> </span></span><span lang=PT style='font-size:14.0pt;mso-bidi-font-size:
-11.0pt;line-height:136%;font-family:"Arial MT",sans-serif;letter-spacing:-.05pt'>P</span><span
-lang=PT style='font-family:"Arial MT",sans-serif;letter-spacing:-.05pt'>ROF</span><span
-lang=PT style='font-size:14.0pt;mso-bidi-font-size:11.0pt;line-height:136%;
-font-family:"Arial MT",sans-serif;letter-spacing:-.05pt'>.</span><span lang=PT
-style='font-size:14.0pt;mso-bidi-font-size:11.0pt;line-height:136%;font-family:
-"Arial MT",sans-serif;letter-spacing:-.95pt'> </span><span lang=PT
-style='font-size:14.0pt;mso-bidi-font-size:11.0pt;line-height:136%;font-family:
-"Arial MT",sans-serif;letter-spacing:-.05pt'>C</span><span lang=PT
-style='font-family:"Arial MT",sans-serif;letter-spacing:-.05pt'>ALEBE </span><span
-lang=PT style='font-family:"Arial MT",sans-serif'>DE </span><span lang=PT
-style='font-size:14.0pt;mso-bidi-font-size:11.0pt;line-height:136%;font-family:
-"Arial MT",sans-serif'>P</span><span lang=PT style='font-family:"Arial MT",sans-serif'>AULA<span
-style='letter-spacing:-.1pt'> </span></span><span lang=PT style='font-size:
-14.0pt;mso-bidi-font-size:11.0pt;line-height:136%;font-family:"Arial MT",sans-serif'>B</span><span
-lang=PT style='font-family:"Arial MT",sans-serif'>IANCHINI<o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-top:.05pt;margin-right:0cm;margin-bottom:0cm;
-margin-left:221.2pt;margin-bottom:.0001pt'><span lang=PT style='font-size:14.0pt;
-mso-bidi-font-size:11.0pt;font-family:"Arial MT",sans-serif;mso-hansi-font-family:
-"Times New Roman"'>D</span><span lang=PT style='font-family:"Arial MT",sans-serif;
-mso-hansi-font-family:"Times New Roman"'>ATA<span style='letter-spacing:-.1pt'>
-</span>DE<span style='letter-spacing:-.05pt'> </span></span><span lang=PT
-style='font-size:14.0pt;mso-bidi-font-size:11.0pt;font-family:"Arial MT",sans-serif;
-mso-hansi-font-family:"Times New Roman"'>E</span><span lang=PT
-style='font-family:"Arial MT",sans-serif;mso-hansi-font-family:"Times New Roman"'>NTREGA</span><span
-lang=PT style='font-size:14.0pt;mso-bidi-font-size:11.0pt;font-family:"Arial MT",sans-serif;
-mso-hansi-font-family:"Times New Roman"'>:<span style='letter-spacing:-.95pt'> </span>---<o:p></o:p></span></p>
-
-<p class=MsoBodyText><span lang=PT style='font-size:15.0pt;mso-bidi-font-size:
-12.0pt;font-family:"Arial MT",sans-serif;mso-hansi-font-family:Tahoma'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoBodyText><span lang=PT style='font-size:15.0pt;mso-bidi-font-size:
-12.0pt;font-family:"Arial MT",sans-serif;mso-hansi-font-family:Tahoma'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoBodyText><span lang=PT style='font-size:13.0pt;mso-bidi-font-size:
-12.0pt;font-family:"Arial MT",sans-serif;mso-hansi-font-family:Tahoma'><o:p>&nbsp;</o:p></span></p>
-
-<h1 style='mso-list:l0 level1 lfo1;tab-stops:108.45pt 108.5pt'><![if !supportLists]><span
-lang=PT style='mso-font-width:99%'><span style='mso-list:Ignore'>1<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span lang=PT>Engenharia<span style='letter-spacing:
--.15pt'> </span>de<span style='letter-spacing:-.2pt'> </span>Requisitos<o:p></o:p></span></h1>
-
-<p class=MsoBodyText style='margin-top:16.05pt;margin-right:73.8pt;margin-bottom:
-0cm;margin-left:73.1pt;margin-bottom:.0001pt;text-align:justify;line-height:
-93%'><span lang=PT style='mso-font-width:85%'>As estações de trem
-freqüentemente fornecem máquinas de vender bilhetes que imprimem<span
-style='letter-spacing:.05pt'> </span></span><span lang=PT style='mso-font-width:
-90%'>um</span><span lang=PT> <span style='letter-spacing:-.9pt'><span
-style='mso-spacerun:yes'> </span></span><span style='letter-spacing:-.05pt;
-mso-font-width:89%'>b</span><span style='letter-spacing:-.05pt;mso-font-width:
-93%'>il</span><span style='mso-font-width:84%'>hete</span> <span
-style='letter-spacing:-.95pt'><span style='mso-spacerun:yes'> </span></span><span
-style='letter-spacing:-.05pt;mso-font-width:91%'>q</span><span
-style='mso-font-width:92%'>u<span style='letter-spacing:-.05pt'>a</span></span><span
-style='mso-font-width:90%'>nd</span><span style='mso-font-width:88%'>o</span> <span
-style='letter-spacing:-.9pt'><span style='mso-spacerun:yes'> </span></span><span
-style='mso-font-width:90%'>um</span> <span style='letter-spacing:-.9pt'><span
-style='mso-spacerun:yes'> </span></span><span style='letter-spacing:-.05pt;
-mso-font-width:87%'>c</span><span style='letter-spacing:-.05pt;mso-font-width:
-93%'>li</span><span style='mso-font-width:84%'>en<span style='letter-spacing:
--.05pt'>t</span></span><span style='mso-font-width:85%'>e</span> <span
-style='letter-spacing:-.9pt'><span style='mso-spacerun:yes'> </span></span><span
-style='letter-spacing:-.05pt;mso-font-width:93%'>i</span><span
-style='mso-font-width:88%'>nse</span><span style='mso-font-width:76%'>r</span><span
-style='mso-font-width:85%'>e</span> <span style='letter-spacing:-.9pt'><span
-style='mso-spacerun:yes'> </span></span><span style='mso-font-width:91%'>a</span>
-<span style='letter-spacing:-.95pt'><span style='mso-spacerun:yes'> </span></span><span
-style='letter-spacing:-.05pt;mso-font-width:91%'>q</span><span
-style='mso-font-width:92%'>u<span style='letter-spacing:-.05pt'>a</span></span><span
-style='mso-font-width:84%'>n<span style='letter-spacing:-.1pt'>t</span></span><span
-style='letter-spacing:.05pt;mso-font-width:93%'>i</span><span style='mso-font-width:
-91%'>a</span> <span style='letter-spacing:-.95pt'><span
-style='mso-spacerun:yes'> </span></span><span style='letter-spacing:-.05pt;
-mso-font-width:87%'>c</span><span style='mso-font-width:83%'>or</span><span
-style='mso-font-width:76%'>r</span><span style='mso-font-width:83%'>eta</span> <span
-style='letter-spacing:-1.0pt'><span style='mso-spacerun:yes'> </span></span><span
-style='letter-spacing:-.05pt;mso-font-width:86%'>pa</span><span
-style='mso-font-width:86%'>r</span><span style='mso-font-width:91%'>a</span> <span
-style='letter-spacing:-.95pt'><span style='mso-spacerun:yes'> </span></span><span
-style='letter-spacing:-.05pt;mso-font-width:90%'>pag</span><span
-style='letter-spacing:.3pt;mso-font-width:90%'>a</span><span style='mso-font-width:
-76%'>r</span> <span style='letter-spacing:-1.0pt'><span
-style='mso-spacerun:yes'> </span></span><span style='mso-font-width:91%'>a</span>
-<span style='letter-spacing:-.95pt'><span style='mso-spacerun:yes'> </span></span><span
-style='letter-spacing:-.05pt;mso-font-width:88%'>pa</span><span
-style='mso-font-width:88%'>s</span><span style='mso-font-width:86%'>s</span><span
-style='mso-font-width:88%'>ag<span style='letter-spacing:-.15pt'>e</span>m</span><span
-style='mso-font-width:43%'>.</span> <span style='letter-spacing:-.95pt'><span
-style='mso-spacerun:yes'> </span></span><span style='mso-font-width:90%'>As máquinas
-mantêm uma soma total da quantidade de dinheiro que coletou durante toda<span
-style='letter-spacing:.05pt'> </span></span><span style='mso-font-width:95%'>sua<span
-style='letter-spacing:-.35pt'> </span>operação.</span><o:p></o:p></span></p>
-
-<p class=MsoBodyText><span lang=PT><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoBodyText style='margin-top:.55pt'><span lang=PT style='font-size:
-9.0pt;mso-bidi-font-size:12.0pt'><o:p>&nbsp;</o:p></span></p>
 
 <h2 style='mso-list:l0 level2 lfo1;tab-stops:108.45pt 108.5pt'><![if !supportLists]><span
 lang=PT style='letter-spacing:-.05pt'><span style='mso-list:Ignore'>1.1<span
@@ -1198,29 +978,6 @@ Ator | Descrição
 Cliente | Usuário da máquina de vender bilhetes.
 
 
- </span><![endif]><!--[if gte vml 1]></o:wrapblock><![endif]--><br
-style='mso-ignore:vglayout' clear=ALL>
-<b style='mso-bidi-font-weight:normal'><i style='mso-bidi-font-style:normal'><span
-lang=PT style='font-size:5.5pt;mso-bidi-font-size:12.0pt;font-family:"Arial",sans-serif;
-mso-hansi-font-family:Tahoma;mso-bidi-font-family:Tahoma'><o:p></o:p></span></i></b></p>
-
-<p class=MsoBodyText style='margin-top:.35pt'><b style='mso-bidi-font-weight:
-normal'><i style='mso-bidi-font-style:normal'><span lang=PT style='font-size:
-13.0pt;mso-bidi-font-size:12.0pt;font-family:"Arial",sans-serif;mso-hansi-font-family:
-Tahoma;mso-bidi-font-family:Tahoma'><o:p>&nbsp;</o:p></span></i></b></p>
-
-<p class=MsoBodyText style='margin-top:3.05pt;margin-right:64.15pt;margin-bottom:
-0cm;margin-left:73.1pt;margin-bottom:.0001pt;line-height:93%'><span lang=PT
-style='mso-font-width:85%'>É<span style='letter-spacing:1.0pt'> </span>importante<span
-style='letter-spacing:1.0pt'> </span>salientar<span style='letter-spacing:1.0pt'>
-</span>que<span style='letter-spacing:1.1pt'> </span>estes<span
-style='letter-spacing:1.05pt'> </span>diagramas<span style='letter-spacing:
-1.05pt'> </span>representam<span style='letter-spacing:1.0pt'> </span>apenas<span
-style='letter-spacing:1.1pt'> </span>o<span style='letter-spacing:1.0pt'> </span>fluxo<span
-style='letter-spacing:1.05pt'> </span>principal<span style='letter-spacing:
-.95pt'> </span>dos<span style='letter-spacing:1.05pt'> </span>casos<span
-style='letter-spacing:-3.05pt'> </span></span><span lang=PT style='mso-font-width:
-95%'>de<span style='letter-spacing:-.25pt'> </span>uso.</span><span lang=PT><o:p></o:p></span></p>
 
 <!--EndFragment-->
 </body>
